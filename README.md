@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0735-asteroid-collision](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 ## Stack
 |  |
@@ -34,4 +35,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
