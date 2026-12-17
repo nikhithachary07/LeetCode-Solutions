@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0217-contains-duplicate](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0735-asteroid-collision](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0345-reverse-vowels-of-a-string](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 ## Hash Table
@@ -54,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/nikhithachary07/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
